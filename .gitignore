@@ -1,0 +1,5 @@
+.env
+v_agricola/
+__pycache__venv/
+__pycache__/
+*.pyc
